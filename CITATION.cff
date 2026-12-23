@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this, please cite it as below."
+type: software
+title: "codebase-width: how many coding agents fit into one codebase?"
+abstract: "When several coding agents work on one project at the same time, tasks that touch the same file have to follow each other. This program reads the git history of a project and counts two numbers: the chance that two tasks touch a common file, and the share of the tasks that touch the busiest file. From them follow a ceiling that no way of working can pass, the merged tasks and the repeated work for any number of agents, the best number of agents for given prices, and what it would bring to keep the busiest files out of the tasks. It needs Python and git, nothing else."
+authors:
+  - family-names: Uribe
+    given-names: Edgar
+repository-code: "https://github.com/edgaruribe369/codebase-width"
+url: "https://github.com/edgaruribe369/codebase-width"
+license: Apache-2.0
+date-released: 2026-12-22
+keywords:
+  - "coding agents"
+  - "parallel development"
+  - "merge conflicts"
+  - "optimistic concurrency control"
+  - "scalability"
+  - "git"

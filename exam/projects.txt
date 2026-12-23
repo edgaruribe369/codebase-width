@@ -1,0 +1,68 @@
+# Exam projects, written down before any of their histories was read. "lines": lines are read as well as files.
+# agents and tools around language models
+google-gemini/gemini-cli lines
+anomalyco/opencode
+cline/cline lines
+RooCodeInc/Roo-Code
+continuedev/continue
+openclaw/openclaw
+badlogic/pi-mono lines
+QwenLM/qwen-code lines
+charmbracelet/crush lines
+NousResearch/hermes-agent
+browser-use/browser-use lines
+langchain-ai/langchain
+langchain-ai/langgraph lines
+vercel/ai
+zed-industries/zed
+langfuse/langfuse
+mastra-ai/mastra
+BerriAI/litellm
+gastownhall/gastown lines
+ggml-org/llama.cpp lines
+vllm-project/vllm
+huggingface/transformers
+pytorch/pytorch
+# other programs
+rust-lang/cargo lines
+astral-sh/ruff
+bevyengine/bevy
+denoland/deno
+tokio-rs/tokio lines
+kubernetes/kubernetes
+prometheus/prometheus lines
+grafana/grafana
+hashicorp/terraform
+etcd-io/etcd lines
+facebook/react
+vercel/next.js
+microsoft/vscode
+microsoft/TypeScript
+sveltejs/svelte lines
+withastro/astro lines
+storybookjs/storybook
+excalidraw/excalidraw lines
+pandas-dev/pandas
+scikit-learn/scikit-learn lines
+numpy/numpy lines
+scipy/scipy
+home-assistant/core
+apache/airflow
+apache/kafka
+elastic/elasticsearch
+duckdb/duckdb
+bitcoin/bitcoin lines
+rails/rails lines
+laravel/framework lines
+dotnet/aspnetcore
+nodejs/node
+Homebrew/brew lines
+# reserve, in this order, for every project of the list that cannot be read or has fewer than 600 tasks with a pull request
+ansible/ansible
+matplotlib/matplotlib
+pydantic/pydantic
+ray-project/ray
+flutter/flutter
+streamlit/streamlit
+caddyserver/caddy
+eslint/eslint
